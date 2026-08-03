@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://snooooowman-byte.github.io/rieki-calc/sitemap.xml
